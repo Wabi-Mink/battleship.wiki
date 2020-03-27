@@ -15,7 +15,7 @@ The player will pick a square they want to fire at.
 The blue dots indicate the shot the player fired missed.
 The fire dots indicate the hits on a ship. They will turn to red if the ship is destroyed completely.
 ![7](https://user-images.githubusercontent.com/62103105/77717868-92ff3d80-7035-11ea-9adb-87d501765587.PNG)
-The players commence their battle until one of them get all their battleships destroyed.
+The players continue to battle until one of the player's battalion is destroyed.
 # Score
 ![8](https://user-images.githubusercontent.com/62103105/77717873-95fa2e00-7035-11ea-9e4b-1d622be9b3e7.PNG)
 

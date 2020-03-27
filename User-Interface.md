@@ -1,5 +1,3 @@
-# User Interface
-
 Please refer to [Game Screens and Flow](https://github.com/Wabi-Mink/battleship/wiki/Game-screens-and-flow) before reading this page.
 # Intro
 This opening screen allows for the player to:

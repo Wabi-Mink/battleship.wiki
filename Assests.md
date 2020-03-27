@@ -11,6 +11,7 @@
 * Fire icon
 * Miss icon
 * Weapon
+* Result/Score
 
 # Audio Files
 * Background music

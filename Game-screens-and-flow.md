@@ -8,7 +8,7 @@ There are two options available for a player.
 After choosing one option, the player has to place their ships to begin the game.
 ![4](https://user-images.githubusercontent.com/62103105/77717844-8c70c600-7035-11ea-943b-ac89ad26eb28.PNG)
 ![5](https://user-images.githubusercontent.com/62103105/77717855-8f6bb680-7035-11ea-99f4-6fcaf49d7df2.PNG)
-# In play
+# In Play
 The player will pick a square they want to fire at. 
 ![6](https://user-images.githubusercontent.com/62103105/77717861-91ce1080-7035-11ea-8190-fa1cbeadde60.PNG)
 

@@ -11,8 +11,8 @@ After choosing one option, the player has to place their ships to begin the game
 # In play
 The player will pick a square they want to fire at. 
 ![6](https://user-images.githubusercontent.com/62103105/77717861-91ce1080-7035-11ea-8190-fa1cbeadde60.PNG)
-The blue dots indicate the shot the player fired missed.
 
+The blue dots indicate the shot the player fired missed.
 The fire dots indicate the hits on a ship. They will turn to red if the ship is destroyed completely.
 ![7](https://user-images.githubusercontent.com/62103105/77717868-92ff3d80-7035-11ea-9adb-87d501765587.PNG)
 The players commence their battle until one of them get all their battleships destroyed.

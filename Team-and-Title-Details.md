@@ -1,5 +1,5 @@
-# Battleship
-## Team 5 
+# Battleship - Team 5
+
 ### Lam Duong | Zane Ross | Monique Kuhn
 #### 102257701   |  101937251  | 101131147
 ***

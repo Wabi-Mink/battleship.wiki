@@ -1,5 +1,3 @@
-# Gameplay
-
 ## 1. Planning Phase
 Players will first be allocated 1 minute to arrange 5 ships, all with a unique design and different sizes. The ships come in the following variations and players receive one of each ship.
 

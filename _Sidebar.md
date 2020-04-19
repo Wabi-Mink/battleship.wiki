@@ -1,26 +1,26 @@
 ## Table of Contents
 ### **Project Details**
-[1. Team and Title details](https://github.com/Wabi-Mink/battleship/wiki/Team-and-Title-Details)
+* [Team and Title details](https://github.com/Wabi-Mink/battleship/wiki/Team-and-Title-Details)
 
-[2. Gameplay Overview](https://github.com/Wabi-Mink/battleship/wiki/Gameplay-Overview)
+* [Gameplay Overview](https://github.com/Wabi-Mink/battleship/wiki/Gameplay-Overview)
 
-[3. Game Screens and Flow](https://github.com/Wabi-Mink/battleship/wiki/Game-screens-and-flow)
+* [Game Screens and Flow](https://github.com/Wabi-Mink/battleship/wiki/Game-screens-and-flow)
 
-[4. User Interface](https://github.com/Wabi-Mink/battleship/wiki/User-Interface)
+* [User Interface](https://github.com/Wabi-Mink/battleship/wiki/User-Interface)
 
-[5. Gameplay](https://github.com/Wabi-Mink/battleship/wiki/Gameplay)
+* [Gameplay](https://github.com/Wabi-Mink/battleship/wiki/Gameplay)
 
-[6. Assests](https://github.com/Wabi-Mink/battleship/wiki/Assests)
+* [Assests](https://github.com/Wabi-Mink/battleship/wiki/Assests)
 
 ### **Progress**
-[1. .VB bugs]()
+* [.VB bugs]()
 
-[2. Converting the code base from .vb to C#]()
+* [Converting the code base from .vb to C#]()
 
-[3. C# Bugs]()
+* [C# Bugs]()
 
-[4. Game Files]()
+* [Game Files]()
 
-[5. Coding Standards]()
+* [Coding Standards]()
 
-[6. Extension Ideas]()
+* [Extension Ideas]()

@@ -1,4 +1,11 @@
-Having converted the code base to C#, it is now necessary to identify and familiarise ourselves with the current game play bugs. Some minor code fixes were necessary in order to get the code into a running state, these have been detailed first.
+Having converted the code base to C#, it is now necessary to identify and familiarise ourselves with the current game play bugs. Some minor code fixes were necessary in order to get the code into a running state, these have been detailed at the end of this document.
+### Identified Game Play Bugs
+* When placing ships before the match starts, they appear 3 squares below where the player clicks.
+* Sometimes when you hit the random button it just says “There is already a ship at [x,x]” and just says 
+* The direction buttons to change which way the ship is facing do not work properly when clicked.
+* The game does not take turns, it lets the player take multiple shots in a row before the computer responds and vice versa. 
+* When you type in your initials for the leader board it only allows displays 2 characters at a time instead of 3.
+* Opening audio is very loud and not very user friendly
 
 ### Initial Compilation Errors and their fixes
 * **CS0738** Player.cs: line 11
@@ -41,11 +48,3 @@ public SeaGrid(Dictionary<ShipName, Ship> ships){_GameTiles = new Tile[Width, He
 >_Cannot convert null to type parameter 'T' because it could be a non-nullable value type. Consider using 'default(T)' instead._
 
 `if (m_ThreadStaticValue is null)` --> `if (m_ThreadStaticValue == null)`
-
-### Identified Game Play Bugs
-* When placing ships before the match starts, they appear 3 squares below where the player clicks.
-* Sometimes when you hit the random button it just says “There is already a ship at [x,x]” and just says 
-* The direction buttons to change which way the ship is facing do not work properly when clicked.
-* The game does not take turns, it lets the player take multiple shots in a row before the computer responds and vice versa. 
-* When you type in your initials for the leader board it only allows displays 2 characters at a time instead of 3.
-* Opening audio is very loud and not very user friendly

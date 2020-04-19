@@ -10,7 +10,7 @@
 ### **Progress**
 * [.VB bugs]()
 * [Converting the code base from .vb to C#](https://github.com/Wabi-Mink/battleship/wiki/Converting-the-code-base-from-.vb-to-C%23)
-* [C# Bugs]()
+* [C# Bugs](https://github.com/Wabi-Mink/battleship/wiki/C%23-Bugs)
 * [Game Files]()
 * [Coding Standards]()
 * [Extension Ideas]()

@@ -22,7 +22,8 @@ Proper indentation should be applied throughout documents, every time a line of 
 
 ## Layout 
 ### Braces/Curly Brackets ({})
-When a Method, Class or set of statements is declared the initial { will be located on the same line as the reason for it being there, however no further code will be permitted on that line and must be entered on the next line. I.e.
+When a Method, Class or set of statements is declared the initial { will be located on the same line as the reason for it being there, however no further code will be permitted on that line and must be entered on the next line. 
+
 `if (i == 7) {
 i * 8;
 return i;}`

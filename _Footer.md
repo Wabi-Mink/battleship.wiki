@@ -16,3 +16,6 @@ To provide a standard set of protocols developers will follow the coding convent
 * **Method - ** Upper Camelcase _(i.e. MyMethod)_
 * **Interface - ** 'I' + Upper Camelcase _(i.e. IMyInterface)_
 * **Property- ** Upper Camelcase _(i.e. MyProperty)_
+
+## Indentation 
+Proper indentation should be applied throughout documents, every time a line of code is indented within {} it should be indented a further 3 spaces or 1 tab (8 spaces) compared to its predecessor outside of the {}.

@@ -7,5 +7,12 @@ For this project the team is strongly recommended to use **Visual Studio 2019** 
 
 ## Naming Conventions
 To provide a standard set of protocols developers will follow the coding conventions recommended popularly implemented in the industry by C# developers which includes the following: 
-* **Private Fields - ** '_' + Lower Camelcase (i.e. _privateField)
-* **Local Variables - ** Lower Camelcase (i.e. localInt)
+
+* **Private Fields - ** '_' + Lower Camelcase _(i.e. _privateField)_
+* **Public/Protected/Internal Fields - ** Upper Camelcase _(i.e. MyField)_
+* **Local Variables - ** Lower Camelcase _(i.e. localInt)_
+* **Parameter - ** Lower Camelcase _(i.e. parameterName)_
+* **Class - ** Upper Camelcase _(i.e. MyCounterClass)_
+* **Method - ** Upper Camelcase _(i.e. MyMethod)_
+* **Interface - ** 'I' + Upper Camelcase _(i.e. IMyInterface)_
+* **Property- ** Upper Camelcase _(i.e. MyProperty)_

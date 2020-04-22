@@ -24,6 +24,13 @@ Proper indentation should be applied throughout documents, every time a line of 
 ### Braces/Curly Brackets ({})
 When a Method, Class or set of statements is declared the initial { will be located on the same line as the reason for it being there, however no further code will be permitted on that line and must be entered on the next line. 
 
-if (i == 7) {
-   i * 8;
-   return i;}
+## Commenting Standards
+Developers are expected to leave at least one comment per method or class. Seeing as there are varying levels of skill and experience among the developers it is ideal for as much commenting to be left as possible. Multi line comments and single line comments are both acceptable. 
+
+* // // = Single Line Comment Syntax
+* /* */ = Single Line Comment Syntax
+
+## Further Reference/Coding Standards
+For further references to coding standards and recommended practices members of the team should refer to Microsoft's C# Documentation. 
+* Microsoft C# Coding Conventions (https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+* Microsoft C# General Documentation (https://docs.microsoft.com/en-us/dotnet/csharp/)

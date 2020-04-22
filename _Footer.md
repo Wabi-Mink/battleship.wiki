@@ -19,3 +19,10 @@ To provide a standard set of protocols developers will follow the coding convent
 
 ## Indentation 
 Proper indentation should be applied throughout documents, every time a line of code is indented within {} it should be indented a further 3 spaces or 1 tab (8 spaces) compared to its predecessor outside of the {}.
+
+## Layout 
+### Braces/Curly Brackets ({})
+When a Method, Class or set of statements is declared the initial { will be located on the same line as the reason for it being there, however no further code will be permitted on that line and must be entered on the next line. I.e.
+`if (i == 7) {
+i * 8;
+return i;}`

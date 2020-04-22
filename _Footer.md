@@ -1,6 +1,6 @@
 ### SWE20001 Pass/Credit Project
 
-# Project Coding Standard
+# Project Coding Standards
 
 ## Integrated Development Environment (IDE)
 For this project the team is strongly recommended to use **Visual Studio 2019** or later as this allows for required unit testing and appropriate plugins that will be required for this projects development life cycle. 

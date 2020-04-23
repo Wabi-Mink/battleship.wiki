@@ -1,0 +1,1 @@
+* We could add functionality so that if player 1 wins they get to see the enemies side in a full screen display with their ships and hits and misses, or an animation showing the full game play from start to finish sped up with all hits and misses. 

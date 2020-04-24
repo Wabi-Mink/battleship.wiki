@@ -13,4 +13,4 @@
 * [C# Bugs](https://github.com/Wabi-Mink/battleship/wiki/C%23-Bugs)
 * [Game Files]()
 * [Coding Standards]()
-* [Extension Ideas]()
+* [Extension Ideas](https://github.com/Wabi-Mink/battleship/wiki/Extension-Ideas)

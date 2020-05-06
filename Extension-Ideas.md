@@ -7,5 +7,3 @@
 * Add keybindings such as m for mute, r for rotate etc.
 
 * Add a best of 3 option.
-
-* Add Ability To Rotate Ships On Setup.

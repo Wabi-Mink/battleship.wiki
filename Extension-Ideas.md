@@ -1,7 +1,7 @@
 Extension ideas are categorised and prioritised using the MoSCoW principle
 
 ## Should
-* Add volume slider or mute button
+* Add mute button
 * Insert a larger name for highscore tracking
 * Add keybindings such as m for mute, r for rotate etc 
 

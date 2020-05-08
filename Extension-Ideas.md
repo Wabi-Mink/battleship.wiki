@@ -1,9 +1,17 @@
-* We could add functionality so that if player 1 wins they get to see the enemies side in a full screen display with their ships and hits and misses, or an animation showing the full game play from start to finish sped up with all hits and misses. 
+Extension ideas are categorised and prioritised using the MoSCoW principle
 
-* Add volume slider or mute button.
+## Should
+* Add volume slider or mute button
+* Insert a larger name for highscore tracking
+* Add keybindings such as m for mute, r for rotate etc 
 
-* Add full screen capability.
+## Could 
+* Add full screen capability
+* Export Highscores as a html file
+* Display side by side comparison of both player's boards at the conclusion of the game
 
-* Add keybindings such as m for mute, r for rotate etc.
-
-* Add a best of 3 option.
+## Won't 
+* Online Multiplayer
+* Customisable keybindings
+* Hand Held console input
+* Update visuals with alternative design

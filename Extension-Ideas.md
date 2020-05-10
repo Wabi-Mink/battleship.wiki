@@ -3,7 +3,7 @@ Extension ideas are categorised and prioritised using the MoSCoW principle
 ## Should
 * Add mute button
 * Insert a larger name for highscore tracking
-* Add keybindings such as m for mute, r for rotate etc 
+* Add keybindings to move ships around map using (WASD)
 
 ## Could 
 * Add full screen capability

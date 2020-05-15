@@ -14,7 +14,7 @@
 * [Extensions]()
 * [Product Reviews]()
 
-### [Project Wrap-up]()
+### [Project Wrap-up](https://github.com/Wabi-Mink/battleship/wiki/Project-Wrap-up)
 
 ***
 

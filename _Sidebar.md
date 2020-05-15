@@ -12,7 +12,7 @@
 * [Setting up the Project]()
 * [Debugging]()
 * [Extensions]()
-* [Product Reviews]()
+* [Product Retrospective]()
 
 ### [Project Wrap-up](https://github.com/Wabi-Mink/battleship/wiki/Project-Wrap-up)
 

@@ -24,7 +24,7 @@
 * [User Interface](https://github.com/Wabi-Mink/battleship/wiki/User-Interface)
 * [Gameplay](https://github.com/Wabi-Mink/battleship/wiki/Gameplay)
 * [Assests](https://github.com/Wabi-Mink/battleship/wiki/Assests)
-* [.VB bugs]()
+* [.VB bugs](https://github.com/Wabi-Mink/battleship/wiki/.VB-Bugs)
 * [Converting the code base from .vb to C#](https://github.com/Wabi-Mink/battleship/wiki/Converting-the-code-base-from-.vb-to-C%23)
 * [C# Bugs](https://github.com/Wabi-Mink/battleship/wiki/C%23-Bugs)
 * [Game File Description](https://github.com/Wabi-Mink/battleship/wiki/File-Descriptions)

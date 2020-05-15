@@ -10,7 +10,7 @@
 ### **Product Details**
 * [About the Game](https://github.com/Wabi-Mink/battleship/wiki/About-the-Game)
 * [Setting up the Project](https://github.com/Wabi-Mink/battleship/wiki/Setting-up-the-Project)
-* [Debugging]()
+* [Debugging](https://github.com/Wabi-Mink/battleship/wiki/Debugging)
 * [Extensions]()
 * [Product Retrospective](https://github.com/Wabi-Mink/battleship/wiki/Product-Retrospective)
 

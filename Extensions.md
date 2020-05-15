@@ -18,15 +18,15 @@ Extension ideas are categorised and prioritised using the MoSCoW principle. Wher
 * Update visuals with alternative design
 
 ## Implemented Extensions
-Mute and Unmute Feature
+### Mute and Unmute Feature
 
 ![Mute button](https://user-images.githubusercontent.com/61999686/82018177-12210180-96c8-11ea-9560-ac6c03dc3e8b.png)
 
-Insert a larger name for highscore tracking
+### Insert a larger name for highscore tracking
 
 ![High Score entry](https://user-images.githubusercontent.com/61999686/82018536-d89cc600-96c8-11ea-8ecc-61d61123ea41.png)
 
-Add keybindings to move ships around map using (WASD)
+### Add keybindings to move ships around map using (WASD)
 
 Video of this can be viewed [here](https://drive.google.com/open?id=1yRDM0VEWILYI8FXhZODfjCsCa9omep6-)
 

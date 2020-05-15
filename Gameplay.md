@@ -15,3 +15,5 @@ The attacking player (determine by a coin flip or agreement between players) wil
 
 ## 3. Defending Phase
 After attacking players are in the defending phase, the player simply waits for their opponent to select a square they want to attack and will receive feedback whether their ship a ship was hit or whether the player missed. 
+
+The game will be developed for Windows, Mac and Linux systems capable of running the SwinGame engine.  

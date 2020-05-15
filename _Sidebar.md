@@ -11,7 +11,7 @@
 * [About the Game](https://github.com/Wabi-Mink/battleship/wiki/About-the-Game)
 * [Setting up the Project](https://github.com/Wabi-Mink/battleship/wiki/Setting-up-the-Project)
 * [Debugging](https://github.com/Wabi-Mink/battleship/wiki/Debugging)
-* [Extensions]()
+* [Extensions](https://github.com/Wabi-Mink/battleship/wiki/Extensions)
 * [Product Retrospective](https://github.com/Wabi-Mink/battleship/wiki/Product-Retrospective)
 
 ### [Project Wrap-up](https://github.com/Wabi-Mink/battleship/wiki/Project-Wrap-up)

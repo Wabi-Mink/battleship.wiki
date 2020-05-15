@@ -6,6 +6,7 @@
 * [Management Tools](https://github.com/Wabi-Mink/battleship/wiki/Management-Tools)
 * [Management Techniques](https://github.com/Wabi-Mink/battleship/wiki/Management-Techniques)
 * [Process Retrospectives](https://github.com/Wabi-Mink/battleship/wiki/Process-Retrospectives)
+* [Issues We Faced](https://github.com/Wabi-Mink/battleship/wiki/Issues-We-Faced)
 
 ### **Product Details**
 * [About the Game](https://github.com/Wabi-Mink/battleship/wiki/About-the-Game)

@@ -8,7 +8,7 @@
 * [Process Retrospectives](https://github.com/Wabi-Mink/battleship/wiki/Process-Retrospectives)
 
 ### **Product Details**
-* [About the Game]()
+* [About the Game](https://github.com/Wabi-Mink/battleship/wiki/About-the-Game)
 * [Setting up the Project]()
 * [Debugging]()
 * [Extensions]()

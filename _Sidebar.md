@@ -1,12 +1,29 @@
 ## Table of Contents
-### **Project Details**
-* [Team and Title details](https://github.com/Wabi-Mink/battleship/wiki/Team-and-Title-Details)
+
+### [Home](https://github.com/Wabi-Mink/battleship/wiki)
+
+### **Progress Details**
+* [Management Tools]()
+* [Management Techniques]()
+* [Process Retrospectives]()
+
+### **Product Details**
+* [About the Game]()
+* [Setting up the Project]()
+* [Debugging]()
+* [Extensions]()
+* [Product Reviews]()
+
+### [Final Reflection/Conclusion]()
+
+***
+
+
+### **Appendix**
 * [Game Screens and Flow](https://github.com/Wabi-Mink/battleship/wiki/Game-screens-and-flow)
 * [User Interface](https://github.com/Wabi-Mink/battleship/wiki/User-Interface)
 * [Gameplay](https://github.com/Wabi-Mink/battleship/wiki/Gameplay)
 * [Assests](https://github.com/Wabi-Mink/battleship/wiki/Assests)
-
-### **Appendix**
 * [.VB bugs]()
 * [Converting the code base from .vb to C#](https://github.com/Wabi-Mink/battleship/wiki/Converting-the-code-base-from-.vb-to-C%23)
 * [C# Bugs](https://github.com/Wabi-Mink/battleship/wiki/C%23-Bugs)

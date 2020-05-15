@@ -3,8 +3,8 @@
 ### [Home](https://github.com/Wabi-Mink/battleship/wiki)
 
 ### **Progress Details**
-* [Management Tools]()
-* [Management Techniques]()
+* [Management Tools](https://github.com/Wabi-Mink/battleship/wiki/Management-Tools)
+* [Management Techniques](https://github.com/Wabi-Mink/battleship/wiki/Management-Techniques)
 * [Process Retrospectives](https://github.com/Wabi-Mink/battleship/wiki/Process-Retrospectives)
 
 ### **Product Details**

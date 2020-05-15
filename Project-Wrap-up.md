@@ -12,4 +12,3 @@ Following this the team then [debugged](https://github.com/Wabi-Mink/battleship/
 
 * [Weekly Documents](https://drive.google.com/open?id=1x7R7YG9x_IUJgppxRjcaY9a0UtievgEe)
 * [Final Product Review Document](https://drive.google.com/open?id=1ontS7Ym30N8Ft3yFEImRdV7obNfhSxYw)
-* [Final Process Retrospective Document](https://drive.google.com/open?id=1XFXaw5GcAaJgg-jLUnufoKhttABd6OJ-)

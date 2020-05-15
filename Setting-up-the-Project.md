@@ -1,3 +1,5 @@
 As a team, it is valuable to set up the project in a manner that everyone agrees on and understands; links provided in this page outlines the processes taken to achieve this. 
 
 Firstly the team discussed and finalised coding standards and IDE as documented in [Project Coding Standards](https://github.com/Wabi-Mink/battleship/wiki/Project-Coding-Standards). Following this, the team then downloaded and began running the **Battleships Project**. From here, we identified the [.VB Bugs](https://github.com/Wabi-Mink/battleship/wiki/.VB-Bugs), studied and familiarised ourselves with the files and their [File Descriptions](https://github.com/Wabi-Mink/battleship/wiki/File-Descriptions). With this completed we were then able to identify any [Unused Files](https://github.com/Wabi-Mink/battleship/wiki/Unused-Files).
+
+It was required by the **Product Owner** that the code base of the game would be provided in C#. In order to achieve this, the team followed the steps provided in the [Converting the code base from .vb to C#](https://github.com/Wabi-Mink/battleship/wiki/Converting-the-code-base-from-.vb-to-C%23) documentation. 

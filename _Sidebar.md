@@ -30,4 +30,3 @@
 * [Game File Description](https://github.com/Wabi-Mink/battleship/wiki/File-Descriptions)
 * [Unused Files](https://github.com/Wabi-Mink/battleship/wiki/Unused-Files)
 * [Coding Standards](https://github.com/Wabi-Mink/battleship/wiki/Project-Coding-Standards)
-* [Extension Ideas](https://github.com/Wabi-Mink/battleship/wiki/Extension-Ideas)

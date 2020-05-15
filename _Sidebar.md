@@ -7,7 +7,7 @@
 * [Gameplay](https://github.com/Wabi-Mink/battleship/wiki/Gameplay)
 * [Assests](https://github.com/Wabi-Mink/battleship/wiki/Assests)
 
-### **Progress**
+### **Appendix**
 * [.VB bugs]()
 * [Converting the code base from .vb to C#](https://github.com/Wabi-Mink/battleship/wiki/Converting-the-code-base-from-.vb-to-C%23)
 * [C# Bugs](https://github.com/Wabi-Mink/battleship/wiki/C%23-Bugs)
